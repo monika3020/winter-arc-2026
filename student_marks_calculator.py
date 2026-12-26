@@ -1,5 +1,4 @@
 print("STUDENT MARKS CALCULATOR")
-
 name = input("Enter your name: ")
 
 mark1 = float(input("Enter subject 1 marks: "))
