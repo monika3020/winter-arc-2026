@@ -1,6 +1,5 @@
 print("STUDENT MARKS CALCULATOR")
 name = input("Enter your name: ")
-
 mark1 = float(input("Enter subject 1 marks: "))
 mark2 = float(input("Enter subject 2 marks: "))
 mark3 = float(input("Enter subject 3 marks: "))
